@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv
+
+# Distribution / packaging (PyInstaller)
+build/
+dist/
+*.egg-info
+*.spec
+
+# macOS
+.DS_Store
